@@ -1,0 +1,306 @@
+Script started on 2026-12-06 22:24:01-05:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="170" LINES="12"]
+[aidengomes@loki 4310-project]$ "For reference, I'm using 'httpbin.org' to test my client because it was great endpoints for testing :)"
+bash: For reference, I'm using 'httpbin.org' to test my client because it was great endpoints for testing :): command not found
+
+[aidengomes@loki 4310-project]$ ./gttp
+Usage: ./gttp <destination_url>
+
+[aidengomes@loki 4310-project]$ ./gttp http://httpbin.org/html
+--2026-12-06 22:25:49-- http://httpbin.org/html
+Resolving httpbin.org -> ... 54.172.45.38... 3.221.253.123... 44.209.237.184
+Connecting to httpbin.org/html [ 54.172.45.38 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 3741 [text/html; charset=utf-8]
+--2026-12-06 22:25:49-- > 'html.html' saved [3 KB]
+
+
+--2026-12-06 22:25:49-- http://somewhere/
+Resolving somewhere -> Error: Unable to resolve domain name 'somewhere' to an IP address. Name or service not known
+
+
+--2026-12-06 22:25:49-- http://httpbin.org/json
+Resolving httpbin.org -> ... 44.209.237.184... 54.172.45.38... 3.221.253.123
+Connecting to httpbin.org/json [ 44.209.237.184 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 429 [application/json]
+--2026-12-06 22:25:49-- > 'json.json' saved [429 bytes]
+
+
+[aidengomes@loki 4310-project]$ [aidengomes@loki 4310-project]$ ll
+total 116
+-rw-r--r-- 1 aidengomes aidengomes  4582 Dec  6 22:04 dns-parsing.hpp
+-rwxr-xr-x 1 aidengomes aidengomes 75280 Dec  6 22:23 gttp
+-rw-r--r-- 1 aidengomes aidengomes  3741 Dec  6 22:25 html.html
+-rw-r--r-- 1 aidengomes aidengomes  8541 Dec  6 22:22 http-handling.hpp
+-rw-r--r-- 1 aidengomes aidengomes   429 Dec  6 22:25 json.json
+-rw-r--r-- 1 aidengomes aidengomes  8392 Dec  6 22:14 program.cpp
+-rw-r--r-- 1 aidengomes aidengomes     0 Dec  6 22:24 proj-gttp.log
+
+[aidengomes@loki 4310-project]$ cat html.html 
+<!DOCTYPE html>
+<html>
+  <head>
+  </head>
+  <body>
+      <h1>Herman Melville - Moby-Dick</h1>
+
+      <div>
+        <p>
+          Availing himself of the mild, summer-cool weather that now reigned in these latitudes, and in preparation for the peculiarly active pursuits shortly to be anticipated, Perth, the begrimed, blistered old blacksmith, had not removed his portable forge to the hold again, after concluding his contributory work for Ahab's leg, but still retained it on deck, fast lashed to ringbolts by the foremast; being now almost incessantly invoked by the headsmen, and harpooneers, and bowsmen to do some little job for them; altering, or repairing, or new shaping their various weapons and boat furniture. Often he would be surrounded by an eager circle, all waiting to be served; holding boat-spades, pike-heads, harpoons, and lances, and jealously watching his every sooty movement, as he toiled. Nevertheless, this old man's was a patient hammer wielded by a patient arm. No murmur, no impatience, no petulance did come from him. Silent, slow, and solemn; bowing over still further his chronically broken back, he toiled away, as if toil were life itself, and the heavy beating of his hammer the heavy beating of his heart. And so it was.‚Most miserable! A peculiar walk in this old man, a certain slight but painful appearing yawing in his gait, had at an early period of the voyage excited the curiosity of the mariners. And to the importunity of their persisted questionings he had finally given in; and so it came to pass that every one now knew the shameful story of his wretched fate. Belated, and not innocently, one bitter winter's midnight, on the road running between two country towns, the blacksmith half-stupidly felt the deadly numbness stealing over him, and sought refuge in a leaning, dilapidated barn. The issue was, the loss of the extremities of both feet. Out of this revelation, part by part, at last came out the four acts of the gladness, and the one long, and as yet uncatastrophied fifth act of the grief of his life's drama. He was an old man, who, at the age of nearly sixty, had postponedly encountered that thing in sorrow's technicals called ruin. He had been an artisan of famed excellence, and with plenty to do; owned a house and garden; embraced a youthful, daughter-like, loving wife, and three blithe, ruddy children; every Sunday went to a cheerful-looking church, planted in a grove. But one night, under cover of darkness, and further concealed in a most cunning disguisement, a desperate burglar slid into his happy home, and robbed them all of everything. And darker yet to tell, the blacksmith himself did ignorantly conduct this burglar into his family's heart. It was the Bottle Conjuror! Upon the opening of that fatal cork, forth flew the fiend, and shrivelled up his home. Now, for prudent, most wise, and economic reasons, the blacksmith's shop was in the basement of his dwelling, but with a separate entrance to it; so that always had the young and loving healthy wife listened with no unhappy nervousness, but with vigorous pleasure, to the stout ringing of her young-armed old husband's hammer; whose reverberations, muffled by passing through the floors and walls, came up to her, not unsweetly, in her nursery; and so, to stout Labor's iron lullaby, the blacksmith's infants were rocked to slumber. Oh, woe on woe! Oh, Death, why canst thou not sometimes be timely? Hadst thou taken this old blacksmith to thyself ere his full ruin came upon him, then had the young widow had a delicious grief, and her orphans a truly venerable, legendary sire to dream of in their after years; and all of them a care-killing competency.
+        </p>
+      </div>
+  </body>
+</html>
+
+[aidengomes@loki 4310-project]$ cat json.json 
+{
+  "slideshow": {
+    "author": "Yours Truly", 
+    "date": "date of publication", 
+    "slides": [
+      {
+        "title": "Wake up to WonderWidgets!", 
+        "type": "all"
+      }, 
+      {
+        "items": [
+          "Why <em>WonderWidgets</em> are great", 
+          "Who <em>buys</em> WonderWidgets"
+        ], 
+        "title": "Overview", 
+        "type": "all"
+      }
+    ], 
+    "title": "Sample Slide Show"
+  }
+}
+
+[aidengomes@loki 4310-project]$ ./gttp httpbin.org/status/400 http://httpbin.org/status/404 httpbin.org/status/500 http://httpbin.org/status/403
+--2026-12-06 22:27:05-- http://httpbin.org/status/400
+Resolving httpbin.org -> ... 3.221.253.123... 44.209.237.184... 54.172.45.38
+Connecting to httpbin.org/status/400 [ 3.221.253.123 ]:80... connected.
+HTTP request sent, awaiting response...400 Bad Request
+Error 400: Bad Request - The server could not understand the request.
+
+
+--2026-12-06 22:27:05-- http://httpbin.org/status/404
+Resolving httpbin.org -> ... 54.172.45.38... 3.221.253.123... 44.209.237.184
+Connecting to httpbin.org/status/404 [ 54.172.45.38 ]:80... connected.
+HTTP request sent, awaiting response...404 Not Found
+Error 404: Not Found - The requested resource could not be found on the server.
+
+
+--2026-12-06 22:27:06-- http://httpbin.org/status/500
+Resolving httpbin.org -> ... 44.209.237.184... 54.172.45.38... 3.221.253.123
+Connecting to httpbin.org/status/500 [ 44.209.237.184 ]:80... connected.
+HTTP request sent, awaiting response...500 Internal Server Error
+Error 500: Internal Server Error - The server encountered an unexpected issue while processing the request.
+
+
+--2026-12-06 22:27:06-- http://httpbin.org/status/403
+Resolving httpbin.org -> ... 3.221.253.123... 44.209.237.184... 54.172.45.38
+Connecting to httpbin.org/status/403 [ 3.221.253.123 ]:80... connected.
+HTTP request sent, awaiting response...403 Error
+Error: Received HTTP status code 403 from the server.
+
+
+[aidengomes@loki 4310-project]$ ./gttp httpbin.org/image/jpeg httpbin.org/image/png httpbin.org/image/svg httpbin.org/image/webp
+--2026-12-06 22:28:00-- http://httpbin.org/image/jpeg
+Resolving httpbin.org -> ... 54.172.45.38... 3.221.253.123... 44.209.237.184
+Connecting to httpbin.org/image/jpeg [ 54.172.45.38 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 35588 [image/jpeg]
+--2026-12-06 22:28:00-- > 'jpeg.jpg' saved [34 KB]
+
+
+--2026-12-06 22:28:00-- http://httpbin.org/image/png
+Resolving httpbin.org -> ... 44.209.237.184... 54.172.45.38... 3.221.253.123
+Connecting to httpbin.org/image/png [ 44.209.237.184 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 8090 [image/png]
+--2026-12-06 22:28:00-- > 'png.png' saved [7 KB]
+
+
+--2026-12-06 22:28:00-- http://httpbin.org/image/svg
+Resolving httpbin.org -> ... 3.221.253.123... 44.209.237.184... 54.172.45.38
+Connecting to httpbin.org/image/svg [ 3.221.253.123 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 8984 [image/svg+xml]
+--2026-12-06 22:28:00-- > 'svg.svg' saved [8 KB]
+
+
+--2026-12-06 22:28:00-- http://httpbin.org/image/webp
+Resolving httpbin.org -> ... 54.172.45.38... 3.221.253.123... 44.209.237.184
+Connecting to httpbin.org/image/webp [ 54.172.45.38 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 10568 [image/webp]
+--2026-12-06 22:28:00-- > 'webp.webp' saved [10 KB]
+
+
+[aidengomes@loki 4310-project]$ ls -lh
+total 192K
+-rw-r--r-- 1 aidengomes aidengomes 4.5K Dec  6 22:04 dns-parsing.hpp
+-rwxr-xr-x 1 aidengomes aidengomes  74K Dec  6 22:23 gttp
+-rw-r--r-- 1 aidengomes aidengomes 3.7K Dec  6 22:25 html.html
+-rw-r--r-- 1 aidengomes aidengomes 8.4K Dec  6 22:22 http-handling.hpp
+-rw-r--r-- 1 aidengomes aidengomes  35K Dec  6 22:28 jpeg.jpg
+-rw-r--r-- 1 aidengomes aidengomes  429 Dec  6 22:25 json.json
+-rw-r--r-- 1 aidengomes aidengomes 8.0K Dec  6 22:28 png.png
+-rw-r--r-- 1 aidengomes aidengomes 8.2K Dec  6 22:14 program.cpp
+-rw-r--r-- 1 aidengomes aidengomes 8.0K Dec  6 22:26 proj-gttp.log
+-rw-r--r-- 1 aidengomes aidengomes 8.8K Dec  6 22:28 svg.svg
+-rw-r--r-- 1 aidengomes aidengomes  11K Dec  6 22:28 webp.webp
+
+[aidengomes@loki 4310-project]$ file jpeg.jpg 
+jpeg.jpg: JPEG image data, JFIF standard 1.01, resolution (DPCM), density 28x28, segment length 16, comment: "Edited by Paul Sherman for WPClipart, Public Domain", baseline, precision 8, 239x178, components 3
+
+[aidengomes@loki 4310-project]$ file png.png 
+png.png: PNG image data, 100 x 100, 8-bit/color RGB, non-interlaced
+
+[aidengomes@loki 4310-project]$ file svg.svg 
+svg.svg: SVG Scalable Vector Graphics image
+
+[aidengomes@loki 4310-project]$ file webp.webp 
+webp.webp: RIFF (little-endian) data, Web/P image
+
+[aidengomes@loki 4310-project]$ I can't exactly show pictures from the command line for obvious reasons, but running 'file' does recognize the images as their respective  files. For comparison, I'll download the same same images using 'wget':
+bash: I: command not found
+
+[aidengomes@loki 4310-project]$ rm jpeg.jpg png.png svg.svg webp.webp 
+
+[aidengomes@loki 4310-project]$ I can't exactly show pictures from the command line for obvious reasons, but running 'file' does recognize the images as their respective files. For comparison, I'll download the same same images using 'wget':file webp.webp 
+wget
+--2026-12-06 22:31:34--  http://httpbin.org/image/jpeg
+Resolving httpbin.org (httpbin.org)... 54.172.45.38, 44.209.237.184, 3.221.253.123, ...
+Connecting to httpbin.org (httpbin.org)|54.172.45.38|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 35588 (35K) [image/jpeg]
+Saving to: ‚jpeg‚
+
+jpeg                                         0%[                                                                                       ]       0  --.-KB/s               jpeg                                       100%[======================================================================================>]  34.75K  --.-KB/s    in 0.02s   
+
+2026-12-06 22:31:35 (1.43 MB/s) - ‚jpeg‚ saved [35588/35588]
+
+--2026-12-06 22:31:35--  http://httpbin.org/image/png
+Reusing existing connection to httpbin.org:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 8090 (7.9K) [image/png]
+Saving to: ‚png‚
+
+png                                          0%[                                                                                       ]       0  --.-KB/s               png                                        100%[======================================================================================>]   7.90K  --.-KB/s    in 0s      
+
+2026-12-06 22:31:35 (232 MB/s) - ‚png‚ saved [8090/8090]
+
+--2026-12-06 22:31:35--  http://httpbin.org/image/svg
+Reusing existing connection to httpbin.org:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 8984 (8.8K) [image/svg+xml]
+Saving to: ‚svg‚
+
+svg                                          0%[                                                                                       ]       0  --.-KB/s               svg                                        100%[======================================================================================>]   8.77K  --.-KB/s    in 0s      
+
+2026-12-06 22:31:35 (67.4 MB/s) - ‚svg‚ saved [8984/8984]
+
+--2026-12-06 22:31:35--  http://httpbin.org/image/webp
+Reusing existing connection to httpbin.org:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 10568 (10K) [image/webp]
+Saving to: ‚webp‚
+
+webp                                         0%[                                                                                       ]       0  --.-KB/s               webp                                       100%[======================================================================================>]  10.32K  --.-KB/s    in 0s      
+
+2026-12-06 22:31:35 (88.4 MB/s) - ‚webp‚ saved [10568/10568]
+
+FINISHED --2026-12-06 22:31:35--
+Total wall clock time: 0.2s
+Downloaded: 4 files, 62K in 0.02s (2.52 MB/s)
+
+[aidengomes@loki 4310-project]$ Point is, if you check the Length, you can see the exact number of bytes are downloaded, so my program is correctly downloading images
+bash: Point: command not found
+
+[aidengomes@loki 4310-project]$ actually, let's download the images with my program again to try comparing another way
+> ^C
+[aidengomes@loki 4310-project]$ ./gttp httpbin.org/image/jpeg httpbin.org/image/png httpbin.org/image/svg httpbin.org/image/webp
+--2026-12-06 22:39:03-- http://httpbin.org/image/jpeg
+Resolving httpbin.org -> ... 3.221.253.123... 44.209.237.184... 54.172.45.38
+Connecting to httpbin.org/image/jpeg [ 3.221.253.123 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 35588 [image/jpeg]
+--2026-12-06 22:39:03-- > 'jpeg.jpg' saved [34 KB]
+
+
+--2026-12-06 22:39:03-- http://httpbin.org/image/png
+Resolving httpbin.org -> ... 54.172.45.38... 3.221.253.123... 44.209.237.184
+Connecting to httpbin.org/image/png [ 54.172.45.38 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 8090 [image/png]
+--2026-12-06 22:39:03-- > 'png.png' saved [7 KB]
+
+
+--2026-12-06 22:39:03-- http://httpbin.org/image/svg
+Resolving httpbin.org -> ... 44.209.237.184... 54.172.45.38... 3.221.253.123
+Connecting to httpbin.org/image/svg [ 44.209.237.184 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 8984 [image/svg+xml]
+--2026-12-06 22:39:03-- > 'svg.svg' saved [8 KB]
+
+
+--2026-12-06 22:39:03-- http://httpbin.org/image/webp
+Resolving httpbin.org -> ... 3.221.253.123... 44.209.237.184... 54.172.45.38
+Connecting to httpbin.org/image/webp [ 3.221.253.123 ]:80... connected.
+HTTP request sent, awaiting response...200 OK
+Length: 10568 [image/webp]
+--2026-12-06 22:39:03-- > 'webp.webp' saved [10 KB]
+
+
+[aidengomes@loki 4310-project]$ ll
+total 272
+-rw-r--r-- 1 aidengomes aidengomes  4582 Dec  6 22:04 dns-parsing.hpp
+-rwxr-xr-x 1 aidengomes aidengomes 75280 Dec  6 22:23 gttp
+-rw-r--r-- 1 aidengomes aidengomes  3741 Dec  6 22:25 html.html
+-rw-r--r-- 1 aidengomes aidengomes  8541 Dec  6 22:22 http-handling.hpp
+-rw-r--r-- 1 aidengomes aidengomes 35588 Dec  6 22:31 jpeg
+-rw-r--r-- 1 aidengomes aidengomes 35588 Dec  6 22:39 jpeg.jpg
+-rw-r--r-- 1 aidengomes aidengomes   429 Dec  6 22:25 json.json
+-rw-r--r-- 1 aidengomes aidengomes  8090 Dec  6 22:31 png
+-rw-r--r-- 1 aidengomes aidengomes  8090 Dec  6 22:39 png.png
+-rw-r--r-- 1 aidengomes aidengomes  8392 Dec  6 22:14 program.cpp
+-rw-r--r-- 1 aidengomes aidengomes 20480 Dec  6 22:38 proj-gttp.log
+-rw-r--r-- 1 aidengomes aidengomes  8984 Dec  6 22:31 svg
+-rw-r--r-- 1 aidengomes aidengomes  8984 Dec  6 22:39 svg.svg
+-rw-r--r-- 1 aidengomes aidengomes 10568 Dec  6 22:31 webp
+-rw-r--r-- 1 aidengomes aidengomes 10568 Dec  6 22:39 webp.webp
+
+[aidengomes@loki 4310-project]$ sha256sum jpeg
+c028d7aa15e851b0eefb31638a1856498a237faf1829050832d3b9b19f9ab75f  jpeg
+
+[aidengomes@loki 4310-project]$ sha256sum jpeg.jpg 
+c028d7aa15e851b0eefb31638a1856498a237faf1829050832d3b9b19f9ab75f  jpeg.jpg
+
+[aidengomes@loki 4310-project]$ They're the same!
+> ^C
+
+[aidengomes@loki 4310-project]$ sha256sum png
+541a1ef5373be3dc49fc542fd9a65177b664aec01c8d8608f99e6ec95577d8c1  png
+
+[aidengomes@loki 4310-project]$ sha256sum png.png
+541a1ef5373be3dc49fc542fd9a65177b664aec01c8d8608f99e6ec95577d8c1  png.png
+
+[aidengomes@loki 4310-project]$ sha256sum svg
+5abf3aba483ef89e6c7b482fc2f304bb211f2efc14e4393a4a9e7cce3d81290f  svg
+
+[aidengomes@loki 4310-project]$ sha256sum svg.svg 
+5abf3aba483ef89e6c7b482fc2f304bb211f2efc14e4393a4a9e7cce3d81290f  svg.svg
+
+[aidengomes@loki 4310-project]$ sha256sum wbebp
+567cfaf94ebaf279cea4eb0bc05c4655021fb4ee004aca52c096709d3ba87a63  webp
+
+[aidengomes@loki 4310-project]$ sha256sum webp.webp 
+567cfaf94ebaf279cea4eb0bc05c4655021fb4ee004aca52c096709d3ba87a63  webp.webp
+
+[aidengomes@loki 4310-project]$ I believe that's all...
+> ^C
+[aidengomes@loki 4310-project]$ exit
+exit
+
+Script done on 2026-12-06 22:41:09-05:00 [COMMAND_EXIT_CODE="130"]
