@@ -1,12 +1,10 @@
-# COIS-4310H: HTTP Client Application — *"gttp"*
+# HTTP Client Application — *"gttp"*
 
-### Aiden Gomes (0801606)
-
----
+## ~Aiden Gomes
 
 ## Overview
 
-This application was created as part of a Computer Networks course project, emulating an HTTP communication process + data retrieval in similar fashion to the GNU 'wget' tool.
+This application was created as part of a Computer Networks (COIS-4310H) course project, emulating an HTTP communication process + data retrieval in similar fashion to the GNU `wget` tool.
 
 ## Core Features
 
@@ -15,23 +13,36 @@ This application was created as part of a Computer Networks course project, emul
 - Creating a socket to the destination IP address on port 80 (HTTP) to connect to the destination server for sending requests
 - Sending an HTTP GET request to retrieve document and/or image data from the destination server as specified in the URL argument
 - Retrieving and parsing the HTTP response 'packet' from the destination server for respective handling based on status code and body data
-- Saving/Downloading the requested URL contents to a local file in the user's current directory, similar to how 'wget' functions
+- Saving/Downloading the requested URL contents to a local file in the user's current directory
 
 ## Tech Stack
 
 This program was implemented in C++ under the C++20 Standard as it uses the initializer `sockaddr_in`. This program also uses POSIX API functions to execute its core features, such as `socket()` and `connect()`, so this program is intended for POSIX-compatible environments such as Linux and macOS.
 
-Moreover, the program implements an HTTP parsing + handling logic without using high-level HTTP tools like `curl` or `wget` or using commands such as `exec()`. The DNS URL-to-address logic is achieved using a C++ networking tool (`getaddrinfo()`) to translate a given domain/hostname + port into a socket address, though the program does not use IPv6 networking or TLS encryption in HTTPS.
+The program implements an HTTP parsing + handling logic without using high-level HTTP tools like `curl` or `wget` or using commands such as `exec()`. The DNS URL-to-address logic is achieved using a C++ networking tool (`getaddrinfo()`) to translate a given domain/hostname + port into a socket address, though the program currently does not use IPv6 networking or TLS encryption in HTTPS.
 
 ## How to Run
 
-1. Install a C++ compiler with C++20 support
-2. Compile the main program (`g++ -std=c++20 -Wall program.cpp -o gttp` — also ensure header files `dns-parsing.hpp` and `http-handling.hpp` are inside the same directory to access core program functions)
-3. Run the executable program with a command line argument (`./gttp <destination_url>`)
+### Prerequisites
 
-(Note: multiple command line arguments are allowed when executing the program)
+- A C++ compiler with C++20 support
+- A terminal/command prompt
 
-## Example Usage
+### Installation
+
+1. Clone the repository or download the project files
+2. Navigate to the project directory
+3. Compile the program using:
+
+    `g++ std=c++20 -Wall program.cpp dns-parsing.cpp http-handling.cpp -o gttp`
+
+### Usage
+
+Run the executable file with a destination URL as a command line argument:
+
+    ./gttp <destination_URL>
+
+(Note: Multiple command line arugments may be passed to the program)
 
 For example usage, please refer to [Sample Output](./project-gttp.log)
 
