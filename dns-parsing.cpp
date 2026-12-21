@@ -1,6 +1,6 @@
 /*
     [ HTTP Client Application - DNS Parsing Module ]
-    [ Aiden Gomes ] - Dec 2026
+    [ ~Aiden Gomes~ ] - Dec 2026
 
     This file contains the implementation of the DNS parsing functions for the HTTP client application.
     Key functions include:

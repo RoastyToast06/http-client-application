@@ -1,6 +1,6 @@
 /*
-    [ HTTP Client Application - HTTP Protocol Handling - Header File ]
-    [ Aiden Gomes ] - Nov/Dec 2026
+    [ HTTP Client Application - HTTP Protocol Handling Header ]
+    [ ~Aiden Gomes~ ] - Nov/Dec 2026
 
     This header file contains the function declarations for the HTTP handling module of the HTTP client application.
     Key functions include:

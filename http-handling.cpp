@@ -1,6 +1,6 @@
 /*
     [ HTTP Client Application - HTTP Protocol Handling ]
-    [ Aiden Gomes ] - Dec 2026
+    [ ~Aiden Gomes~ ] - Dec 2026
 
     This file contains the implementation of the HTTP handling module for the HTTP client application.
     Key functions include:

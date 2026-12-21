@@ -1,6 +1,6 @@
 /*
-    [ COIS-4310H: Course Project - HTTP Client Application ]
-    [ Aiden Gomes - 0801606] - Nov/Dec 2026
+    [ HTTP Client Application - 'gttp' ]
+    [ ~Aiden Gomes~ ] - Nov/Dec 2026
 
     This program is a custom HTTP client application similar to Linux's `wget`.
     The key functions of this program include:
@@ -11,7 +11,7 @@
         - Parsing the response data and printing the HTML elements to the console
         - Downloading the HTML elements to a local file if the user chooses to do so
     
-    Compilation: `g++ [-Wall -Wextra] program.cpp -o gttp`
+    Compilation: `g++ std=c++20 [-Wall] program.cpp dns-parsing.cpp http-handling.cpp -o gttp`
     Usage: `./gttp <destination_url>`
 
     (I named my program `gttp` just cause my last name starts with a G and the project revolves around HTTP, also sounds better than `G-get` or something similar)

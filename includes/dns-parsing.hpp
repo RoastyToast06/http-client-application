@@ -1,6 +1,6 @@
 /*
-    [ COIS-4310H: Course Project - HTTP DNS Parsing Module ]
-    [ Aiden Gomes - 0801606] - Nov/Dec 2026
+    [ HTTP Client Application - DNS Parsing Header ]
+    [ ~Aiden Gomes~ ] - Nov/Dec 2026
 
     This header file contains the function declarations for the DNS parsing module of the HTTP client application. The key functions of this module include:
         - Parsing a given URL to extract the domain name and path
