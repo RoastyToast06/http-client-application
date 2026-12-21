@@ -25,8 +25,11 @@ The program implements an HTTP parsing + handling logic without using high-level
 
 ### Prerequisites
 
-- A C++ compiler with C++20 support
-- A terminal/command prompt
+- A C++ compiler with C++20 support, check version using:
+    ```
+    g++ --version
+    ```
+- A terminal/command prompt (e.g. Bash, Terminal. etc.)
 
 ### Installation
 
