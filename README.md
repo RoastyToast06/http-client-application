@@ -1,6 +1,6 @@
 # HTTP Client Application — *"gttp"*
 
-## ~Aiden Gomes
+## ~Aiden Gomes~
 
 ## Overview
 
@@ -30,17 +30,19 @@ The program implements an HTTP parsing + handling logic without using high-level
 
 ### Installation
 
-1. Clone the repository or download the project files
+1. Clone the project repository or download the project files
 2. Navigate to the project directory
 3. Compile the program using:
 
-    `g++ std=c++20 -Wall program.cpp dns-parsing.cpp http-handling.cpp -o gttp`
+    ```
+    g++ -std=c++20 program.cpp dns-parsing.cpp http-handling.cpp -o gttp
+    ```
 
 ### Usage
 
 Run the executable file with a destination URL as a command line argument:
 
-    ./gttp <destination_URL>
+`./gttp <destination_URL>`
 
 (Note: Multiple command line arugments may be passed to the program)
 
