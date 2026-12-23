@@ -1,0 +1,3 @@
+/home/gomesy/CodeProjects/HTTP-Client/build/CMakeFiles/gttp.dir
+/home/gomesy/CodeProjects/HTTP-Client/build/CMakeFiles/edit_cache.dir
+/home/gomesy/CodeProjects/HTTP-Client/build/CMakeFiles/rebuild_cache.dir

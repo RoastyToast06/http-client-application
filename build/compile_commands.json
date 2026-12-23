@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/gomesy/CodeProjects/HTTP-Client/build",
+  "command": "/usr/bin/g++ -I/home/gomesy/CodeProjects/HTTP-Client/includes -g -std=gnu++20 -o CMakeFiles/gttp.dir/src/program.cpp.o -c /home/gomesy/CodeProjects/HTTP-Client/src/program.cpp",
+  "file": "/home/gomesy/CodeProjects/HTTP-Client/src/program.cpp",
+  "output": "/home/gomesy/CodeProjects/HTTP-Client/build/CMakeFiles/gttp.dir/src/program.cpp.o"
+},
+{
+  "directory": "/home/gomesy/CodeProjects/HTTP-Client/build",
+  "command": "/usr/bin/g++ -I/home/gomesy/CodeProjects/HTTP-Client/includes -g -std=gnu++20 -o CMakeFiles/gttp.dir/src/dns-parsing.cpp.o -c /home/gomesy/CodeProjects/HTTP-Client/src/dns-parsing.cpp",
+  "file": "/home/gomesy/CodeProjects/HTTP-Client/src/dns-parsing.cpp",
+  "output": "/home/gomesy/CodeProjects/HTTP-Client/build/CMakeFiles/gttp.dir/src/dns-parsing.cpp.o"
+},
+{
+  "directory": "/home/gomesy/CodeProjects/HTTP-Client/build",
+  "command": "/usr/bin/g++ -I/home/gomesy/CodeProjects/HTTP-Client/includes -g -std=gnu++20 -o CMakeFiles/gttp.dir/src/http-handling.cpp.o -c /home/gomesy/CodeProjects/HTTP-Client/src/http-handling.cpp",
+  "file": "/home/gomesy/CodeProjects/HTTP-Client/src/http-handling.cpp",
+  "output": "/home/gomesy/CodeProjects/HTTP-Client/build/CMakeFiles/gttp.dir/src/http-handling.cpp.o"
+}
+]

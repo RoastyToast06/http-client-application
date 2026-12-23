@@ -1,0 +1,5 @@
+# ninja log v7
+0	261	1798043651927530323	CMakeFiles/gttp.dir/src/program.cpp.o	220e05bae0a1d88b
+1	257	1798043692613586089	CMakeFiles/gttp.dir/src/dns-parsing.cpp.o	f2bdf42b2b92597f
+1	283	1798043692614437944	CMakeFiles/gttp.dir/src/http-handling.cpp.o	78599c66b3ece408
+283	310	1798043692895646579	gttp	51057ffd0be90980

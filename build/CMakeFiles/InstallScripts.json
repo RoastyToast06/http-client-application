@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/gomesy/CodeProjects/HTTP-Client/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
