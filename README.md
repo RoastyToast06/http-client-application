@@ -17,18 +17,24 @@ This application was created as part of a Computer Networks (COIS-4310H) course 
 
 ## Tech Stack
 
-This program was implemented in C++ under the C++20 Standard as it uses the initializer `sockaddr_in`. This program also uses POSIX API functions to execute its core features, such as `socket()` and `connect()`, so this program is intended for POSIX-compatible environments such as Linux and macOS.
+This program was implemented in C++ under the C++20 Standard. This program also uses POSIX API functions to execute its core features, such as `socket()` and `connect()`, so this program is intended for POSIX-compatible environments such as Linux and macOS.
 
 The program implements HTTP parsing + handling logic without using high-level HTTP tools like `curl` or `wget` or using commands such as `exec()`. The DNS URL-to-address logic is achieved using a C++ networking tool (`getaddrinfo()`) to translate a given domain/hostname + port into a socket address, though the program currently does not use IPv6 networking or TLS encryption in HTTPS.
+
+This project has been updated to use CMake for configuration. The CMake version required to run this program is version 3.20 or newer, which builds the executable in the 'build/' folder using the source code files in 'src/'.
 
 ## How to Run
 
 ### Prerequisites
 
-- A C++ compiler with C++20 support; check version using:
-    ```
+- A C++ compiler with C++20 support
+- CMake with a minimum version of 3.20; check versions of both using:
+
+    ```text
     g++ --version
+    cmake --version
     ```
+
 - A terminal/command prompt (e.g. Bash, Terminal, etc.)
 
 ### Installation
@@ -37,15 +43,16 @@ The program implements HTTP parsing + handling logic without using high-level HT
 2. Navigate to the project directory
 3. Compile the program using:
 
-    ```
-    g++ -std=c++20 program.cpp dns-parsing.cpp http-handling.cpp -o gttp
+    ```text
+    cmake -S . -B build
+    cmake --build build
     ```
 
 ### Usage
 
 Run the executable file with a destination URL as a command-line argument:
 
-`./gttp <destination_URL>`
+`./build/gttp <destination_URL>`
 
 (Note: Multiple command-line arguments may be passed to the program)
 
