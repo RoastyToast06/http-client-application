@@ -9,7 +9,7 @@
         - Returning the resolved IP address for further processing in the HTTP client application
 */
 
-#include "includes/dns-parsing.hpp"
+#include "dns-parsing.hpp"
 #include <iostream>
 #include <string>
 #include <netdb.h>

@@ -25,8 +25,8 @@
 #include <sys/socket.h>     // For socket functions
 #include <netinet/in.h>     // For sockaddr_in structure
 #include <unistd.h>         // For close() function to close sockets
-#include "includes/dns-parsing.hpp"  // For DNS parsing functions
-#include "includes/http-handling.hpp" // For HTTP handling functions
+#include "dns-parsing.hpp"  // For DNS parsing functions
+#include "http-handling.hpp" // For HTTP handling functions
 
 // -- Globals & Constants -- //
 const int DEST_PORT = 80;  // Default HTTP port
